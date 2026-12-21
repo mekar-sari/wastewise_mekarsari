@@ -1,0 +1,4 @@
+.impact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+.impact-card .icon { font-size: 2rem; margin-bottom: 10px; }
+.impact-card h3 { color: var(--primary-dark); margin-bottom: 8px; }
+.impact-card p { color: var(--text-muted); font-size: 0.95rem; }

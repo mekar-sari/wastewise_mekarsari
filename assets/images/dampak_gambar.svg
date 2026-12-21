@@ -1,0 +1,117 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600">
+
+<defs>
+ <linearGradient id="sky" x2="0" y2="1">
+  <stop stop-color="#d9f0d3"></stop>
+  <stop offset="1" stop-color="#f5f8e9"></stop>
+ </linearGradient>
+</defs>
+
+<!-- Background -->
+<rect width="1000" height="600" fill="url(#sky)"></rect>
+
+<!-- Judul -->
+<text x="500" y="55" text-anchor="middle" font-size="34" font-weight="bold" fill="#185c34">
+ DAMPAK SAMPAH
+</text>
+<text x="500" y="85" text-anchor="middle" font-size="17" fill="#49764b">
+ Ancaman Sampah bagi Lingkungan Desa Mekar Sari
+</text>
+
+<!-- Tanah -->
+<path d="M0 420 Q250 390 500 425 T1000 410 V600 H0Z" fill="#83ad62"></path>
+
+<!-- Pencemaran air -->
+<rect x="30" y="170" width="450" height="250" rx="20" fill="#b9e0dc"></rect>
+
+<text x="255" y="205" text-anchor="middle" font-size="23" font-weight="bold" fill="#175c70">
+ 1. PENCEMARAN AIR
+</text>
+
+<path d="M30 310 Q130 270 220 310 T480 310 V420 H30Z" fill="#399ab5"></path>
+
+<path d="M30 345 Q130 320 220 345 T480 345" fill="none" stroke="#b5e9e9" stroke-width="6"></path>
+
+<!-- Sampah di sungai -->
+<g fill="#e4d9b6">
+ <rect x="100" y="280" width="55" height="25" rx="5" transform="rotate(-15 100 280)"></rect>
+ <rect x="290" y="320" width="55" height="22" rx="5"></rect>
+</g>
+<g fill="#e8c54c">
+ <path d="M200 285 L220 270 L240 285 L235 315 L205 315Z"></path>
+</g>
+<g fill="#eeeeee">
+ <path d="M360 270 Q380 255 395 275 L390 315 L365 310Z"></path>
+</g>
+
+<!-- Pohon rusak -->
+<path d="M440 310 L440 245" stroke="#795637" stroke-width="13"></path>
+<path d="M440 250 L420 225 M440 265 L460 235" stroke="#795637" stroke-width="8"></path>
+
+<!-- Polusi udara -->
+<rect x="520" y="170" width="450" height="250" rx="20" fill="#e6e9d9"></rect>
+
+<text x="745" y="205" text-anchor="middle" font-size="23" font-weight="bold" fill="#555c46">
+ 2. PENCEMARAN UDARA
+</text>
+
+<!-- Api -->
+<path d="M660 395 Q630 340 675 290
+ Q675 330 700 330 Q720 275 735 245
+ Q780 315 755 395Z" fill="#f29a36"></path>
+
+<path d="M685 395 Q670 350 710 320
+ Q710 355 730 370 Q745 340 745 395Z" fill="#e74c32"></path>
+
+<!-- Asap -->
+<g fill="#8d9990" opacity=".8">
+ <circle cx="680" cy="255" r="25"></circle>
+ <circle cx="720" cy="230" r="30"></circle>
+ <circle cx="760" cy="250" r="25"></circle>
+ <circle cx="790" cy="215" r="33"></circle>
+</g>
+
+<!-- Tempat sampah terbakar -->
+<rect x="620" y="370" width="165" height="45" rx="8" fill="#53685b"></rect>
+
+<!-- Dampak kesehatan -->
+<rect x="30" y="445" width="285" height="125" rx="16" fill="#fff8df"></rect>
+
+<text x="172" y="480" text-anchor="middle" font-size="21" font-weight="bold" fill="#8a6224">
+ 3. GANGGUAN KESEHATAN
+</text>
+<text x="172" y="512" text-anchor="middle" font-size="16" fill="#695d45">
+ Bau, lalat, dan risiko penyakit
+</text>
+<text x="172" y="537" text-anchor="middle" font-size="16" fill="#695d45">
+ akibat sampah menumpuk.
+</text>
+
+<!-- Banjir -->
+<rect x="355" y="445" width="285" height="125" rx="16" fill="#e0effb"></rect>
+
+<text x="497" y="480" text-anchor="middle" font-size="21" font-weight="bold" fill="#27638c">
+ 4. BANJIR
+</text>
+<text x="497" y="512" text-anchor="middle" font-size="16" fill="#435c71">
+ Sampah menyumbat saluran
+</text>
+<text x="497" y="537" text-anchor="middle" font-size="16" fill="#435c71">
+ air dan memicu genangan.
+</text>
+
+<!-- Ekosistem -->
+<rect x="680" y="445" width="290" height="125" rx="16" fill="#e3f2df"></rect>
+
+<text x="825" y="480" text-anchor="middle" font-size="21" font-weight="bold" fill="#28643b">
+ 5. KERUSAKAN ALAM
+</text>
+<text x="825" y="512" text-anchor="middle" font-size="16" fill="#49694d">
+ Hewan dan tumbuhan
+</text>
+<text x="825" y="537" text-anchor="middle" font-size="16" fill="#49694d">
+ terancam pencemaran.
+</text>
+
+</svg>

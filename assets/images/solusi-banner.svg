@@ -1,0 +1,8 @@
+<svg viewBox="0 0 800 220" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="220" rx="20" fill="#d4ecd5"/>
+  <rect x="90" y="55" width="620" height="110" rx="16" fill="#ffffff" stroke="#2e7d32" stroke-width="3"/>
+  <circle cx="170" cy="110" r="34" fill="#43a047"/>
+  <text x="170" y="118" font-size="24" font-weight="bold" fill="#fff" text-anchor="middle" font-family="sans-serif">3R</text>
+  <text x="230" y="102" font-size="24" font-weight="bold" fill="#1b5e20" font-family="sans-serif">Reduce • Reuse • Recycle</text>
+  <text x="230" y="134" font-size="17" fill="#4b634d" font-family="sans-serif">Bank Sampah, Komposting &amp; Relawan Desa Mekar Sari</text>
+</svg>

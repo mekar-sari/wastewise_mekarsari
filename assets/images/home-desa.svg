@@ -1,0 +1,23 @@
+<svg viewBox="0 0 800 540" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="540" rx="28" fill="#dcedc8"/>
+  <circle cx="660" cy="105" r="58" fill="#fff59d"/>
+  <ellipse cx="190" cy="110" rx="75" ry="30" fill="#ffffff" opacity="0.85"/>
+  <ellipse cx="260" cy="100" rx="58" ry="26" fill="#ffffff" opacity="0.85"/>
+  <path d="M0 340 Q210 210 430 330 T800 295 L800 540 L0 540 Z" fill="#81c784"/>
+  <path d="M0 385 Q280 285 550 380 T800 350 L800 540 L0 540 Z" fill="#4caf50"/>
+  <rect x="118" y="295" width="28" height="90" rx="6" fill="#6d4c41"/>
+  <circle cx="132" cy="260" r="58" fill="#2e7d32"/>
+  <circle cx="96" cy="280" r="36" fill="#388e3c"/>
+  <circle cx="168" cy="280" r="36" fill="#43a047"/>
+  <rect x="305" y="310" width="200" height="125" rx="10" fill="#f1f8e9" stroke="#2e7d32" stroke-width="5"/>
+  <polygon points="280,318 405,220 530,318" fill="#33691e"/>
+  <rect x="382" y="365" width="46" height="70" rx="5" fill="#8d6e63"/>
+  <rect x="330" y="344" width="34" height="34" rx="4" fill="#a5d6a7"/>
+  <rect x="446" y="344" width="34" height="34" rx="4" fill="#a5d6a7"/>
+  <rect x="575" y="345" width="60" height="90" rx="8" fill="#2e7d32"/>
+  <rect x="570" y="332" width="70" height="16" rx="5" fill="#1b5e20"/>
+  <text x="605" y="398" font-size="16" font-weight="bold" fill="#fff" text-anchor="middle" font-family="sans-serif">ORG</text>
+  <rect x="655" y="345" width="60" height="90" rx="8" fill="#f9a825"/>
+  <rect x="650" y="332" width="70" height="16" rx="5" fill="#f57f17"/>
+  <text x="685" y="398" font-size="16" font-weight="bold" fill="#fff" text-anchor="middle" font-family="sans-serif">ANR</text>
+</svg>

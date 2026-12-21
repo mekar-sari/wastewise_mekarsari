@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Solusi - WASTE WISE Desa Mekar Sari</title>
+  <link rel="stylesheet" href="css/shared.css" />
+  <link rel="stylesheet" href="css/solusi.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="index.html" class="brand">
+        <img src="assets/images/logo-waste-wise.svg" alt="Logo Waste Wise Desa Mekar Sari" class="brand-logo" />
+        <div class="brand-text">
+          <span class="brand-title">WASTE WISE</span>
+          <span class="brand-sub">Desa Mekar Sari</span>
+        </div>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka menu navigasi">☰</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="data.html" class="nav-link">Data</a>
+        <a href="dampak.html" class="nav-link">Dampak</a>
+        <a href="solusi.html" class="nav-link active">Solusi</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <div class="page-header">
+      <h1>Solusi &amp; Partisipasi Warga</h1>
+      <p>Langkah praktis pengelolaan sampah di Desa Mekar Sari.</p>
+    </div>
+    <img src="assets/images/solusi-banner.svg" alt="Banner Solusi 3R Waste Wise" class="page-banner" />
+    <div class="solutions-list">
+      <div class="solution-item"><h3>1. Pemilahan dari Rumah</h3><p>Pisahkan wadah organik, anorganik, dan residu.</p></div>
+      <div class="solution-item"><h3>2. Kompos &amp; Maggot</h3><p>Olah sampah organik menjadi pupuk dan pakan ternak.</p></div>
+      <div class="solution-item"><h3>3. Bank Sampah Mekar Sari</h3><p>Setorkan sampah anorganik bersih setiap Sabtu pagi.</p></div>
+    </div>
+    <div class="card form-card">
+      <h3>Daftar Jadi Relawan Waste Wise</h3>
+      <form id="volunteerForm">
+        <div class="form-group"><label for="nama">Nama Lengkap</label><input type="text" id="nama" required placeholder="Contoh: Budi Santoso" /></div>
+        <div class="form-group"><label for="dusun">Dusun / RT-RW</label><input type="text" id="dusun" required placeholder="Contoh: Dusun Mekar 1 / RT 02" /></div>
+        <div class="form-group">
+          <label for="peran">Pilihan Kontribusi</label>
+          <select id="peran">
+            <option value="Pilah Sampah">Pilah Sampah dari Rumah</option>
+            <option value="Bank Sampah">Pengurus Bank Sampah</option>
+            <option value="Edukasi">Tim Edukasi &amp; Sosialisasi</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-primary">Kirim Pendaftaran</button>
+        <p id="formMessage" class="form-message"></p>
+      </form>
+    </div>
+    <div class="page-nav-footer">
+      <a href="dampak.html" class="btn btn-secondary">← Kembali ke Dampak</a>
+      <a href="index.html" class="btn btn-primary">Kembali ke Home</a>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 WASTE WISE Desa Mekar Sari • Bersama Menjaga Lingkungan Hijau</p>
+    </div>
+  </footer>
+  <script src="js/nav.js"></script>
+  <script src="js/solusi.js"></script>
+</body>
+</html>
